@@ -1,7 +1,7 @@
 Welcome to **SJdownloader** wiki.
 This guide will walk you through the overview of the project.
 # Walkthrough
-	1. https://github.com/swati-jaiswal/SJdownloader/wiki/home/
+	1. [Introduction](https://github.com/swati-jaiswal/SJdownloader/wiki#introduction)
 	2. [[Specifications|Specifications]]
 	3. [[Features|Features]]
 	4. [[Release Notes|Release notes]]
