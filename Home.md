@@ -1,12 +1,12 @@
 Welcome to **SJdownloader** wiki.
 This guide will walk you through the overview of the project.
 # Walkthrough
-	1. [Introduction](https://github.com/swati-jaiswal/SJdownloader/wiki#introduction)
-	2. [[Specifications|Specifications]]
-	3. [[Features|Features]]
-	4. [[Release Notes|Release notes]]
-	5. [[Change log|Change log]]
-	6. [[Future scope|Future scope]]
+1. [Introduction](#introduction)
+2. [Specifications] (#specifications)
+3. [Features] (#features)
+4. [Release Notes] (#release-notes)
+5. [Change log] (#change-log)
+6. [Future scope] (#future-scope)
 
 ## Introduction
 
@@ -16,9 +16,9 @@ We are trying to integrate all of its functionality so as to serve a wide user-b
 
 ## Specifications
 
-Created on      : Python.
-Platform Support: Windows and Debian based Linux.
-Libraries used  : wxpython, urllib2.
+Created on      : Python.  
+Platform Support: Windows and Debian based Linux.  
+Libraries used  : wxpython, urllib2.  
 
 ## Features
 
@@ -35,12 +35,12 @@ Libraries used  : wxpython, urllib2.
 
 ## Release Notes
 
-v1.0.0
+v1.0.0  
   -Pre-Beta release.
 
 ## Change log
 
-v1.0.0
+v1.0.0  
   -Initial release. See commit log here.
 
 ## Future scope
