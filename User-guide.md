@@ -3,42 +3,43 @@ This guide will walk you through the downloader's interface and usage.
 
 # Walkthrough
 
-	1. Installation.
-	2. Interface and components.
-	3. Screenshots.
-	4. Usage specification.
+1. [Installation] (#installation).
+2. [Interface and components] (#interface-and-components).
+3. [Screenshots] (#screenshots).
+4. [Usage specification] (#usage-specification).
 
 ## Installation
 
 You can install the application in the well known way.  
-Download the exe if you are on windows or .deb if using Linux.    
+Download the [exe] if you are on windows or [.deb] if using Linux.  
 Then for windows, run the setup.exe and for Linux open the setup.deb and go through the step by step procedure.  
-Happy downloading!
+For building from source see the [Dev-guide].  
+Happy downloading!  
 
 ## Interface and components
 
-The downloader has three windows listed as follows.  
+The downloader has three windows listed as follows.    
 
-#### Main window:
- Their is a URL field to enter a URL.  
- A location field to enter the location for saving download.  
+#### Main window:  
+ * Their is a URL field to enter a URL.  
+ * A location field to enter the location for saving download.  
   For this purpose, preferences can also be set to use default location.  
- Check boxes for applying filters on found links.  
- Regex facility to filter links according to your needs.  
- Progress bar to show progress of the download.  
- Links button to show available links.  
- Reset button to reset all widgets, so that to start a new download.  
- Browse button to browse location.  
- Start button to start download.  
- Cancel button to cancel download.  
- Close button to close window, It cancels all downloads and you can not resume them again.  
+ * Check boxes for applying filters on found links.  
+ * Regex facility to filter links according to your needs.  
+ * Progress bar to show progress of the download.  
+ * Links button to show available links.  
+ * Reset button to reset all widgets, so that to start a new download.  
+ * Browse button to browse location.  
+ * Start button to start download.  
+ * Cancel button to cancel download.  
+ * Close button to close window, It cancels all downloads and you can not resume them again.  
 
 #### Preferences window:
  Their is a toolbar having four options:  
    * General   - To set general preferences, like  
-                 * default saving location.  
-                 * history saving options.  
-                 * actions to be taken on already existing files in the same location. 
+      * default saving location.  
+      * history saving options.  
+      * actions to be taken on already existing files in the same location. 
    * Filters   - To select default filters, which is a group of files of a similar kind.  
    * History   - Shows history list of pages visited.  
    * Downloads - To set preferences for no of segments in which the download is to be broken.  
