@@ -3,7 +3,7 @@ Welcome to SJdownloader build instructions for windows.
 1. [Build requirements] (#build-requirements)
 2. [Getting the source] (#getting-the-source)
 3. [Create executable] (#create-executable)
-4. [Create installer] (#create-installer)
+4. [Support] (#support)
 
 ## Build requirements
 You will need pyinstaller for creating the application executable.  
@@ -56,5 +56,6 @@ After this you should run the following command from command prompt:
     
 you will find the executable SJdownloader.exe in dist/SJdownloader/ under your current directory.  
 
+## Support
 If you want to report the software, need help or want to suggest changes you can contact me at [@swati12jaiswal] (https://twitter.com/swati12jaiswal/) or drop me a mail at jaiswalswati94atTheRAteGMail Dot com.
 Visit the [project page] (http://swati-jaiswal.github.io/SJdownloader/).
