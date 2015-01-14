@@ -10,14 +10,16 @@ You will need pyinstaller for creating the application executable.
 * Download pyinstaller from [here] (https://pypi.python.org/pypi/PyInstaller/2.0)  
 * Or if you have [pip] (https://bootstrap.pypa.io/get-pip.py) installed, you should run the following from command prompt:  
 
-    pip install pyinstaller  
+        pip install pyinstaller  
 
 Note: If you download pip from the above link, run the downloaded script with <code>python get-pip.py</code> (may require admin access). After this, run <code>C:\PythonXX\Tools\Scripts\win_add2path.py</code>.  
 
 ## Getting the source
 Get the source by either of following ways:  
-1. git clone https://github.com/swati-jaiswal/SJdownloader.git  
-2. Download the source from [here] (https://github.com/swati-jaiswal/SJdownloader/releases/download/v1.0.0/SJdownloader-1.0.0.zip) and extract the archive.  
+* Clone the repository.  
+
+        >git clone https://github.com/swati-jaiswal/SJdownloader.git  
+* Download the source from [here] (https://github.com/swati-jaiswal/SJdownloader/releases/download/v1.0.0/SJdownloader-1.0.0.zip) and extract the archive.  
 
 In both cases you get a source directory named sjdownloader and some text files.
 
@@ -54,5 +56,5 @@ After this you should run the following command from command prompt:
     
 you will find the executable SJdownloader.exe in dist/SJdownloader/ under your current directory.  
 
-If you want to report the software, need help or want to suggest changes you can contact me at @swati12jaiswal or drop me a mail at jaiswalswati94atTheRAteGMail Dot com.
+If you want to report the software, need help or want to suggest changes you can contact me at [@swati12jaiswal] (https://twitter.com/swati12jaiswal/) or drop me a mail at jaiswalswati94atTheRAteGMail Dot com.
 Visit the [project page] (http://swati-jaiswal.github.io/SJdownloader/).
