@@ -6,13 +6,13 @@ Welcome to SJdownloader build instructions for windows.
 4. [Create installer] (#create-installer)
 
 ## Build requirements
-You will need pyinstaller for creating the application executable and Inno setup for creating installer package.  
-Download pyinstaller from [here] (https://pypi.python.org/pypi/PyInstaller/2.0)  
-or if you have [pip] () installed, you should run the following from command prompt:  
+You will need pyinstaller for creating the application executable.  
+* Download pyinstaller from [here] (https://pypi.python.org/pypi/PyInstaller/2.0)  
+* Or if you have [pip] (https://bootstrap.pypa.io/get-pip.py) installed, you should run the following from command prompt:  
+
     pip install pyinstaller  
 
-You can get Inno setup [here] ().  
-Download the setup and install by following the steps.
+Note: If you download pip from the above link, run the downloaded script with <code>python get-pip.py</code> (may require admin access). After this, run <code>C:\PythonXX\Tools\Scripts\win_add2path.py</code>.  
 
 ## Getting the source
 Get the source by either of following ways:  
