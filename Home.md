@@ -7,6 +7,7 @@ This guide will walk you through the overview of the project.
 4. [Release Notes] (#release-notes)
 5. [Change log] (#change-log)
 6. [Future scope] (#future-scope)
+7. [Support] (#support)
 
 ## Introduction
 
@@ -36,12 +37,12 @@ Libraries used  : wxpython, urllib2.
 ## Release Notes
 
 v1.0.0  
-  -Pre-Beta release.
+  -[Pre-Beta release] (https://github.com/swati-jaiswal/SJdownloader/releases/tag/untagged-b06f5c71699795d49ddd).
 
 ## Change log
 
 v1.0.0  
-  -Initial release. See commit log here.
+  -Initial release. See commit log [here] (https://github.com/swati-jaiswal/SJdownloader/commits/master).
 
 ## Future scope
 
@@ -55,3 +56,7 @@ v1.0.0
 5. Improving the speed of download.
 6. Parallel processing for large downloads.
 7. Documentation improvement.
+
+## Support
+If you want to report the software, need help or want to suggest changes you can contact me at [@swati12jaiswal] (https://twitter.com/swati12jaiswal/) or drop me a mail at jaiswalswati94atTheRAteGMail Dot com.
+Visit the [project page] (http://swati-jaiswal.github.io/SJdownloader/).
