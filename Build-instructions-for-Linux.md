@@ -9,15 +9,20 @@ Welcome to SJdownloader build instructions for Linux.
 6. [Support] (#support)
 
 ## Build requirements
-You will need pyinstaller for creating the application executable.  
+You will need pyinstaller for creating executables and wxpython for source compilation.  
+* Pyinstaller:
 The current version of pyinstaller has some problems in bundling wx with executable in Linux. You can read about this issue [here] (https://github.com/pyinstaller/pyinstaller/pull/81). So you have to install pyinstaller-2.1.1-dev i.e. the development release. Do the following to get the development release:  
-* Get the [source archive] (https://github.com/pyinstaller/pyinstaller/archive/develop.zip).  
+  * Get the [source archive] (https://github.com/pyinstaller/pyinstaller/archive/develop.zip).  
   or  
 
         :~$ git clone https://github.com/pyinstaller/pyinstaller.git  
-* Move the pyinstaller directory to /usr/lib/pythonXX/dist-packages/
-* run <code>sudo python setup.py install</code>
+  * Move the pyinstaller directory to /usr/lib/pythonXX/dist-packages/
+  * run <code>sudo python setup.py install</code>
 It is ready to use now.
+
+* wxpython:  
+
+        :~$ sudo apt-get install python-wxgtk2.8 python-wxtools wx2.8-i18n libwxgtk2.8-dev libgtk2.0-dev
 
 ## Getting the source
 Get the source by either of following ways:  
