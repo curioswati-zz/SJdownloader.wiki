@@ -6,13 +6,15 @@ Welcome to SJdownloader build instructions for windows.
 4. [Support] (#support)
 
 ## Build requirements
-You will need pyinstaller for creating the application executable.  
-* Download pyinstaller from [here] (https://pypi.python.org/pypi/PyInstaller/2.0)  
-* Or if you have [pip] (https://bootstrap.pypa.io/get-pip.py) installed, you should run the following from command prompt:  
+You will need pyinstaller for creating the application executable and wxpython for source compilation.
+* Pyinstaller:  
+  * Download pyinstaller from [here] (https://pypi.python.org/pypi/PyInstaller/2.0)  
+  * Or if you have [pip] (https://bootstrap.pypa.io/get-pip.py) installed, you should run the following from command prompt:  
 
         pip install pyinstaller  
 
-Note: If you download pip from the above link, run the downloaded script with <code>python get-pip.py</code> (may require admin access). After this, run <code>C:\PythonXX\Tools\Scripts\win_add2path.py</code>.  
+  Note: If you download pip from the above link, run the downloaded script with <code>python get-pip.py</code> (may require admin access). After this, run <code>C:\PythonXX\Tools\Scripts\win_add2path.py</code>.  
+* wxpython from [here] (http://wxpython.org/download.php#msw)
 
 ## Getting the source
 Get the source by either of following ways:  
@@ -55,6 +57,10 @@ After this you should run the following command from command prompt:
     pyinstaller SJdownloader.spec  
     
 you will find the executable SJdownloader.exe in dist/SJdownloader/ under your current directory.  
+
+## Configure into system
+Move the SJdownloader directory from dist/ to C:\Program Files\.  
+The application is now ready to be used.
 
 ## Support
 If you want to report the software, need help or want to suggest changes you can contact me at [@swati12jaiswal] (https://twitter.com/swati12jaiswal/) or drop me a mail at jaiswalswati94atTheRAteGMail Dot com.
