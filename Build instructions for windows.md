@@ -21,7 +21,7 @@ Get the source by either of following ways:
 * Clone the repository.  
 
         >git clone https://github.com/swati-jaiswal/SJdownloader.git  
-* Download the source from [here] (https://github.com/swati-jaiswal/SJdownloader/releases/download/v1.0.0/SJdownloader-1.0.0.zip) and extract the archive.  
+* Download the source from [here] (https://github.com/swati-jaiswal/SJdownloader/archive/v1.0.0.zip) and extract the archive.  
 
 In both cases you get a source directory named sjdownloader and some text files.
 
