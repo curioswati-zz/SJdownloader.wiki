@@ -37,7 +37,7 @@ Libraries used  : wxpython, urllib2.
 ## Release Notes
 
 v1.0.0  
-  -[Pre-Beta release] (https://github.com/swati-jaiswal/SJdownloader/releases/tag/untagged-b06f5c71699795d49ddd).
+  -[Pre-Beta release] (https://github.com/swati-jaiswal/SJdownloader/releases/tag/v1.0.0).
 
 ## Change log
 
