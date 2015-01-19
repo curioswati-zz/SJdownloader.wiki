@@ -22,22 +22,21 @@ First you need [python] (https://www.python.org) installed.
 
   * GUI:      wxpython is used for creating the GUI. It has a rich demo to help you in creating widgets and handling
             events on them. you can get wxpython for:  
-          
-            Linux: <code>sudo apt-get install python-wxgtk2.8 python-wxtools wx2.8-i18n libwxgtk2.8-dev libgtk2.0-dev</code>
-            Windows: http://www.wxpython.org/download.php#msw
- 
+    * Linux: <code>sudo apt-get install python-wxgtk2.8 python-wxtools wx2.8-i18n libwxgtk2.8-dev libgtk2.0-dev</code>  
+    * Windows: http://www.wxpython.org/download.php#msw  
             Windows user can get the wx-demo from the same page.  
 
   * Back-end: No external modules are used. All the modules are in python standard library.  
-            You need to have basic knowledge of them, they are:
-            * urllib2
-            * threading
-            * os
-            * sys
-            * json
-            * time
+            You need to have basic knowledge of them, they are:  
+    * urllib2: used for connecting with server and fetching data.  
+    * threading: used for stabilizing the GUI with ongoing download procedure.  
+    * os: used for file operations.  
+    * sys
+    * json: used for reading and writing configurations.  
+    * time: used for saving history.  
+
 ## Selecting scope
-[Here] (https://github.com/swati-jaiswal/SJdownloader/wiki/home#future-scope) is a list of future improvement scope in SJdownloader. You can new features too.  
+[Here] (https://github.com/swati-jaiswal/SJdownloader/wiki#future-scope) is a list of future improvement scope in SJdownloader. You can new features too.  
 If you find a bug, try resolving that.
 
 ## Getting examples
