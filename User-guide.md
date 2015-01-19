@@ -11,7 +11,7 @@ This guide will walk you through the downloader's interface and usage.
 ## Installation
 
 You can install the application in the well known way.  
-Download the [exe] if you are on windows or [.deb] (https://github.com/swati-jaiswal/SJdownloader/releases/download/untagged-b06f5c71699795d49ddd/sjdownloader-1.0.0.deb) if using Linux.  
+Download the [archive] (https://github.com/swati-jaiswal/SJdownloader/releases/download/v1.0.0/sjdownloader-1.0.0.zip) and extract to C:\Program files\, if you are on windows or [.deb] (https://github.com/swati-jaiswal/SJdownloader/releases/download/untagged-b06f5c71699795d49ddd/sjdownloader-1.0.0.deb) if using Linux.  
 
 Then for windows, run the setup.exe.  
 And and for Linux:  
