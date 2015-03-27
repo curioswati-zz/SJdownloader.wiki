@@ -36,7 +36,7 @@ First you need [python] (https://www.python.org) installed.
     * time: used for saving history.  
 
 ## Selecting scope
-[Here] (https://github.com/swati-jaiswal/SJdownloader/wiki#future-scope) is a list of future improvement scope in SJdownloader. You can new features too.  
+[Here] (https://github.com/swati-jaiswal/SJdownloader/wiki#future-scope) is a list of future improvement scope in SJdownloader. You can add new features too.  
 If you find a bug, try resolving that.
 
 ## Getting examples
