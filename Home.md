@@ -37,12 +37,12 @@ Libraries used  : wxpython, urllib2.
 ## Release Notes
 
 v1.0.0  
-  -[Pre-Beta release] (https://github.com/swati-jaiswal/SJdownloader/releases/tag/v1.0.0).
+  -[Pre-Beta release](https://github.com/swati-jaiswal/SJdownloader/releases/tag/v1.0.0).
 
 ## Change log
 
 v1.0.0  
-  -Initial release. See commit log [here] (https://github.com/swati-jaiswal/SJdownloader/commits/master).
+  -Initial release. See commit log [here](https://github.com/swati-jaiswal/SJdownloader/commits/master).
 
 ## Future scope
 
