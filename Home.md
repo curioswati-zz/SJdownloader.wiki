@@ -58,5 +58,5 @@ v1.0.0
 7. Documentation improvement.
 
 ## Support
-If you want to report the software, need help or want to suggest changes you can contact me at [@swati12jaiswal] (https://twitter.com/swati12jaiswal/) or drop me a mail at jaiswalswati94atTheRAteGMail Dot com.
-Visit the [project page] (http://swati-jaiswal.github.io/SJdownloader/).
+If you want to report the software, need help or want to suggest changes you can contact me at [@swati12jaiswal](https://twitter.com/swati12jaiswal/) or drop me a mail at jaiswalswati94atTheRAteGMail Dot com.
+Visit the [project page](http://swati-jaiswal.github.io/SJdownloader/).
