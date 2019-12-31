@@ -2,12 +2,12 @@ Welcome to **SJdownloader** wiki.
 This guide will walk you through the overview of the project.
 # Walkthrough
 1. [Introduction](#introduction)
-2. [Specifications] (#specifications)
-3. [Features] (#features)
-4. [Release Notes] (#release-notes)
-5. [Change log] (#change-log)
-6. [Future scope] (#future-scope)
-7. [Support] (#support)
+2. [Specifications](#specifications)
+3. [Features](#features)
+4. [Release Notes](#release-notes)
+5. [Change log](#change-log)
+6. [Future scope](#future-scope)
+7. [Support](#support)
 
 ## Introduction
 
